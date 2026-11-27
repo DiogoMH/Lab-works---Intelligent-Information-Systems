@@ -1,0 +1,10 @@
+"I was charged twice for my subscription this month, please refund one payment.",Billing,High
+"The app crashes every time I open the settings page on Android 14.",Technical issue,High
+"How can I change the email address linked to my account?",Account management,Low
+"Could you add a dark mode to the dashboard? It would be great for night use.",Feature request,Low
+"I can't log in. The password reset email never arrives.",Account management,High
+"My invoice shows the wrong company name, can you issue a corrected one?",Billing,Medium
+"Export to PDF produces a blank file when the report has more than 50 rows.",Technical issue,Medium
+"Do you offer a student discount for the yearly plan?",Billing,Low
+"Everything is down for our whole team since 9 AM, we cannot work at all.",Technical issue,Critical
+"It would be useful to filter tickets by date range in the reports view.",Feature request,Low
