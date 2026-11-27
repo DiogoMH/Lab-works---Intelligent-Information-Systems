@@ -1,3 +1,4 @@
+X_ticket_text,y_category,y_priority
 "I was charged twice for my subscription this month, please refund one payment.",Billing,High
 "The app crashes every time I open the settings page on Android 14.",Technical issue,High
 "How can I change the email address linked to my account?",Account management,Low
